@@ -41,6 +41,6 @@ Hand-written **JavaScript** and a **PWA** front end, backed by **Cloudflare Page
 
 ---
 
-Made by **[Limitless Webworks](https://limitlessweb.works)** — custom web apps, tools and games, hand-coded from scratch.
+Made by **[Limitless Webworks](https://limitlessweb.works)**, the web studio of Štěpán Ptáček (PtacikCZ) from Náchod, Czech Republic. Custom websites, web apps, tools and games, hand-coded from scratch. [See all projects](https://limitlessweb.works/en/projects/).
 
 > This repository is a project showcase. The source code is proprietary and **not included**. An unofficial app, not affiliated with the canteen or its software vendor. © 2026 Limitless Webworks — all rights reserved.
